@@ -285,3 +285,13 @@ footer {
 }
 
 footer .credit { margin-left: auto; }
+
+/* ---------- teaching page ---------- */
+/* a plain list: course, term; the Ph.D. course is set a little apart from the rest */
+ul.teach { margin: 0; padding-left: 1.3rem; }   /* inside the white block */
+ul.teach li { margin-bottom: 4px; }
+ul.teach li.gap { margin-bottom: 14px; }
+ul.teach .nb { white-space: nowrap; }
+.teachcard { margin-top: 1.9rem; }               /* one white block holding the whole page */
+.teachcard h2 { margin: 1.8rem 0 0.7rem; }
+.teachcard h2:first-child { margin-top: 0.2rem; }

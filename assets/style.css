@@ -156,6 +156,9 @@ a { color: var(--accent); }
 
 .badge.grey { border-color: var(--rule); color: var(--muted); }
 
+/* a badge on its own line under the co-author line starts flush left */
+.meta > .badge:first-child { margin-left: 0; }
+
 /* revise-and-resubmit: filled badge, accent rail, same weight as the JMP card */
 .badge.rr {
   background: var(--accent);

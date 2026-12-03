@@ -156,8 +156,13 @@ a { color: var(--accent); }
 
 .badge.grey { border-color: var(--rule); color: var(--muted); }
 
-/* a badge on its own line under the co-author line starts flush left */
-.meta > .badge:first-child { margin-left: 0; }
+/* status line under the title or co-authors: a short R&R tag, then the journal name in ink */
+.meta.status { font-size: 1.06rem; }
+.meta.status .badge {
+  font-size: 0.92rem; font-weight: 700; letter-spacing: 0.05em; padding: 2px 9px;
+  margin-left: 0; margin-right: 8px; vertical-align: 1px;
+}
+.meta.status em { color: var(--ink); font-weight: 600; }
 
 /* revise-and-resubmit: filled badge, accent rail, same weight as the JMP card */
 .badge.rr {
